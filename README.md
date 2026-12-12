@@ -76,8 +76,8 @@ Cada site é feito sob medida, rápido, bonito no celular e com botão direto pa
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><h1>4+</h1>sites criados</td>
-    <td align="center" width="170"><h1>2</h1>sistemas sob medida</td>
+    <td align="center" width="170"><h1>17+</h1>sites criados</td>
+    <td align="center" width="170"><h1>12</h1>sistemas sob medida</td>
     <td align="center" width="170"><h1>100%</h1>feitos para celular</td>
     <td align="center" width="170"><h1>1 clique</h1>até o seu WhatsApp</td>
   </tr>

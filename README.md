@@ -33,11 +33,13 @@ Cada site é feito sob medida, rápido, bonito no celular e com botão direto pa
   <tr>
     <td width="50%" valign="top">
       <h3>🍇 Santo Açaí</h3>
+      <img src="prints/santo-acai.png" alt="Site Santo Açaí" width="100%" />
       <p>Site vitrine de açaiteria em Três Corações-MG, com o cardápio montado em "camadas do copo" que se revelam na rolagem.</p>
       <p><code>React</code> <code>Tailwind</code> <code>GSAP</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🍭 Douxe Algodão Doce</h3>
+      <img src="prints/douxe.png" alt="Site Douxe Algodão Doce" width="100%" />
       <p>Landing page de encomendas para festas em Varginha-MG, com visual "céu de algodão doce" e orçamento direto no WhatsApp.</p>
       <p><code>React</code> <code>shadcn/ui</code> <code>GSAP</code></p>
     </td>
@@ -45,12 +47,14 @@ Cada site é feito sob medida, rápido, bonito no celular e com botão direto pa
   <tr>
     <td width="50%" valign="top">
       <h3>❄️ Climatiza Fácil</h3>
+      <img src="prints/climatiza.png" alt="Site Climatiza Fácil" width="100%" />
       <p>Site de 5 páginas para empresa de refrigeração em São Paulo, com landing de Natal animada, galeria com filtros e contato via WhatsApp.</p>
       <p><code>Vite</code> <code>JavaScript</code> <code>GSAP</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔧 Garagem do Brown</h3>
-      <p>Site para oficina mecânica, com serviços, localização no mapa e contato rápido.</p>
+      <h3>🧀 Garagem do Brown</h3>
+      <img src="prints/garagem.png" alt="Site Garagem do Brown" width="100%" />
+      <p>Site do empório de queijos, doces e cachaça em Caxambu-MG, com catálogo, harmonizações e pedido pelo WhatsApp.</p>
       <p><code>HTML</code> <code>CSS</code> <code>Netlify</code></p>
     </td>
   </tr>

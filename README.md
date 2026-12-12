@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C084FC&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+shxxrky+%F0%9F%91%8B;Crio+sites+para+com%C3%A9rcios+locais;Landing+pages+com+anima%C3%A7%C3%B5es;Seu+neg%C3%B3cio+no+Google+e+no+WhatsApp" alt="Texto digitando" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C084FC&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+nycolas+%F0%9F%91%8B;Crio+sites+para+com%C3%A9rcios+locais;Landing+pages+com+anima%C3%A7%C3%B5es;Seu+neg%C3%B3cio+no+Google+e+no+WhatsApp" alt="Texto digitando" />
 </p>
 
 <h2>🚀 Sobre mim</h2>

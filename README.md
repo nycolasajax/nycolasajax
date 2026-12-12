@@ -84,7 +84,7 @@ Cada site é feito sob medida, rápido, bonito no celular e com botão direto pa
 </table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shxxrky&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nycolasajax&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens" />
 </p>
 
 <h2>📞 Quer um site para o seu negócio?</h2>
